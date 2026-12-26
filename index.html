@@ -1,24 +1,66 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TaqwaHub: Quran, prayer times and Qibla for Android</title><meta name="description" content="Free Android app with the 15-line Quran, prayer times, Qibla, duas and tasbeeh. No ads. Works offline."><meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self';font-src 'self';style-src 'unsafe-inline';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#1C5F70"><link rel="icon" href="icon.png">
-<style>
-@font-face{font-family:P;font-weight:400;font-display:swap;src:url(poppins-latin-400-normal.woff2)}@font-face{font-family:P;font-weight:500;font-display:swap;src:url(poppins-latin-500-normal.woff2)}@font-face{font-family:P;font-weight:600;font-display:swap;src:url(poppins-latin-600-normal.woff2)}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{font:400 17px/1.6 P,system-ui,sans-serif;color:#14211F;background:#fff}
-.w{max-width:1080px;margin:0 auto;padding:0 24px}
-.top{background:#1C5F70;color:#fff}.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:19px;padding:22px 0}.brand img{width:34px;height:34px}
-.hero{display:grid;gap:44px;padding:22px 0 0}h1{font-weight:600;font-size:clamp(34px,8.6vw,56px);line-height:1.14;letter-spacing:-.02em;text-wrap:balance}
-.lead{margin-top:16px;max-width:34ch;color:#DCEAED;font-size:18px}
-.dl{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;margin-top:28px;border-radius:12px;background:#DDB163;color:#2B1F08;font-weight:600;font-size:18px;text-decoration:none;transition:background .15s}.dl:hover{background:#E8C27C}.dl:active{background:#CFA24F}
-a:focus-visible{outline:3px solid #fff;outline-offset:3px}footer a:focus-visible{outline-color:#1C5F70}
-.meta{margin-top:12px;font-size:15px;color:#DCEAED}
-.ph{display:flex;justify-content:center;gap:14px;padding-bottom:40px}.ph img{flex:0 1 232px;min-width:0;width:0;height:auto;align-self:flex-start;border-radius:22px;border:6px solid #0E3742;background:#fff}
-.how{padding-top:56px;padding-bottom:60px}h2{font-weight:600;font-size:26px;line-height:1.25;letter-spacing:-.01em}ol{margin:22px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:20px}li{counter-increment:s;display:grid;grid-template-columns:26px 1fr;gap:4px 8px}li::before{content:counter(s);font-weight:600;color:#A9782A;font-size:20px;line-height:1.35}li b{font-weight:500}li p{color:#566563;font-size:16px}
-footer{padding-top:24px;padding-bottom:34px;font-size:15px;color:#566563;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}footer b{font-weight:600;color:#14211F}
-@media(min-width:820px){.hero{grid-template-columns:1.05fr 1fr;align-items:end}.hero>div:first-child{padding:34px 0 86px}.ph img{flex-basis:236px}.how{padding-top:72px;padding-bottom:76px}ol{grid-template-columns:repeat(3,1fr);gap:32px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dl{transition:none}}
-</style></head><body>
-<header class="top"><div class="w"><div class="brand"><img src="icon.png" alt="">TaqwaHub</div>
-<div class="hero"><div><h1>Your Quran and prayer times in one app</h1><p class="lead">The 15-line Quran you know, with Qibla, duas and tasbeeh. It works without internet.</p><a class="dl" href="TaqwaHub.apk" download>Download for Android</a><p class="meta">Free, no ads, 63 MB</p></div>
-<div class="ph"><img src="app_home.webp" width="620" height="1322" alt="TaqwaHub home page with today's prayer times"><img src="app_page_203.webp" width="620" height="1322" alt="A 15-line Quran page in TaqwaHub"></div></div></div></header>
-<main class="w how"><h2>How to install</h2><ol><li><div><b>Tap Download</b><p>Wait for TaqwaHub.apk to finish.</p></div></li><li><div><b>Open the file</b><p>If your phone asks, allow installs from your browser.</p></div></li><li><div><b>Tap Install</b><p>Open TaqwaHub and turn on location for prayer times and Qibla.</p></div></li></ol></main>
-<div style="border-top:1px solid #DFE6E8"><footer class="w"><span>Website and app by <b>TillText</b></span><span>Quran pages: King Fahd Complex, Madinah</span></footer></div>
-</body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TaqwaHub: Quran, prayer times and Qibla for Android</title><meta name="description" content="Free Android app with the whole 15-line Quran, prayer times, Qibla, duas and tasbeeh. No ads, and it works without internet.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self' data:;font-src 'self';style-src 'self' 'unsafe-inline';script-src 'self';base-uri 'none';form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#FCF8F0"><meta property="og:title" content="TaqwaHub: Quran, prayer times and Qibla for Android"><meta property="og:description" content="Free Android app with the whole 15-line Quran, prayer times, Qibla, duas and tasbeeh. No ads, and it works without internet."><meta property="og:image" content="https://tilltextt.github.io/taqwahub/share.jpg"><link rel="icon" href="icon.png"><link rel="preload" href="messiri.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="w"><a class="logo" href="./"><img src="icon.png" width="34" height="34" alt="">TaqwaHub</a><nav class="d" aria-label="Main"><a href="./" aria-current=page>Home</a><a href="features.html">Features</a><a href="quran.html">Quran</a><a href="install.html">Install</a><a href="privacy.html">Privacy</a></nav><a class="dl get" href="TaqwaHub.apk" download>Download</a><details><summary aria-label="Menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu"><a href="./" aria-current=page>Home</a><a href="features.html">Features</a><a href="quran.html">Quran</a><a href="install.html">Install</a><a href="privacy.html">Privacy</a></nav></details></div></header>
+<main>
+<section class="hero cor"><div class="w t"><h1>Your Quran and prayers, in one place</h1><p class="lead">The whole 15-line Quran with prayer times, Qibla, duas and tasbeeh.</p><a class="dl" href="TaqwaHub.apk" download><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download for Android</a><small>Free, with no ads. For Android, 63 MB.</small></div><div class="mosque"><picture><source media="(max-width:699px)" srcset="mosque_s.webp"><img src="mosque.webp" width="2600" height="1420" alt="A white and gold mosque at sunrise" fetchpriority="high"></picture></div><div class="mist"></div></section>
+<section class="strip"><div class="w hd"><h2>See the app</h2><div class="ar"><button type="button" data-d="-1" aria-label="Back"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" data-d="1" aria-label="More screens"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></div></div><ul class="sc" id="sc" tabindex="0" aria-label="App screens"><li><h3>Everything on one home page</h3><div class="phone "><div><img src="s_home.webp" width="560" height="1140" alt="Everything on one home page, TaqwaHub screen"></div></div></li><li><h3>The 15-line Quran you know</h3><div class="phone wh"><div><img src="s_page.webp" width="560" height="1140" alt="The 15-line Quran you know, TaqwaHub screen"></div></div></li><li><h3>Prayer times for where you are</h3><div class="phone "><div><img src="s_prayer.webp" width="560" height="1140" alt="Prayer times for where you are, TaqwaHub screen"></div></div></li><li><h3>Find the Qibla anywhere</h3><div class="phone "><div><img src="s_qibla.webp" width="560" height="1140" alt="Find the Qibla anywhere, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Duas in Arabic, Urdu and English</h3><div class="phone "><div><img src="s_duas.webp" width="560" height="1140" alt="Duas in Arabic, Urdu and English, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Keep up with your prayers</h3><div class="phone "><div><img src="s_tracker.webp" width="560" height="1140" alt="Keep up with your prayers, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Count your tasbeeh</h3><div class="phone "><div><img src="s_tasbeeh.webp" width="560" height="1140" alt="Count your tasbeeh, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Both dates, every day</h3><div class="phone "><div><img src="s_calendar.webp" width="560" height="1140" alt="Both dates, every day, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Open any surah or para</h3><div class="phone "><div><img src="s_quran.webp" width="560" height="1140" alt="Open any surah or para, TaqwaHub screen" loading=lazy></div></div></li><li><h3>Easy on your eyes at night</h3><div class="phone bk"><div><img src="s_night.webp" width="560" height="1140" alt="Easy on your eyes at night, TaqwaHub screen" loading=lazy></div></div></li></ul></section>
+<section class="band cor"><div class="w sec q"><div><h2>The same 15 lines you learned from</h2><p class="lead">Every page is the printed mushaf in the IndoPak script, so each ayah is where you expect it. Drag to turn the page.</p><a class="ln" href="quran.html">Read a few pages here</a></div><div class="leaf"><img src="q2.webp" width="880" height="1454" loading="lazy" alt="Surah Al-Fatihah in the 15-line mushaf"></div></div></section>
+<section class="cor"><div class="w sec" style="padding-bottom:64px"><h2>Free for everyone</h2><ul class="pr"><li><svg
+  class="lucide lucide-book-open"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" />
+</svg><div><h3>No ads, ever</h3><p>Nothing to interrupt you while you read.</p></div></li><li><svg
+  class="lucide lucide-house"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+  <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+</svg><div><h3>No account</h3><p>Install it and start. There is nothing to sign up for.</p></div></li><li><svg
+  class="lucide lucide-moon"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</svg><div><h3>No internet needed</h3><p>The Quran, duas and prayer times are all inside the app.</p></div></li><li><svg
+  class="lucide lucide-map-pin"
+  xmlns="http://www.w3.org/2000/svg"
+  width="34"
+  height="34"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</svg><div><h3>Your location stays with you</h3><p>It is only used on your phone, for prayer times and Qibla.</p></div></li></ul></div></section>
+<section class="end"><div class="w"><div class="call"><i></i><i></i><i></i><i></i><h2>Start reading today</h2><p class="lead">Download the file, open it and tap Install.</p><a class="dl" href="TaqwaHub.apk" download><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download for Android</a></div></div></section></main>
+<footer class="cor"><div class="w"><div><a class="logo" href="./"><img src="icon.png" width="34" height="34" alt="">TaqwaHub</a><p style="margin-top:14px">Website and app by <b>TillText</b><br>Quran pages: King Fahd Complex, Madinah</p></div><nav aria-label="Footer"><a href="./" aria-current=page>Home</a><a href="features.html">Features</a><a href="quran.html">Quran</a><a href="install.html">Install</a><a href="privacy.html">Privacy</a></nav></div></footer>
+<script src="lenis.min.js" defer></script><script src="site.js" defer></script></body></html>
